@@ -17,4 +17,4 @@ https://refactoring.guru/pt-br/design-patterns
 
 Este projeto utilizou o ChatGPT (OpenAI) como ferramenta de apoio para compreensão dos padrões de projeto e estruturação da documentação.
 
-As decisões de projeto, adaptações e validações do código foram realizadas pelo autor.
+As decisões de projeto, adaptações e validações do código foram realizadas por mim.
